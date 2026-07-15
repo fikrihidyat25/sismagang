@@ -77,9 +77,7 @@ Route::middleware(['auth', 'role:dosen'])->prefix('dosen')->name('dosen.')->grou
     Route::get('/logbook', [DosenLogbook::class, 'index'])->name('logbook.index');
     Route::put('/logbook/{logbook}', [DosenLogbook::class, 'update'])->name('logbook.update');
     
-    Route::get('/nilai', [DosenNilai::class, 'index'])->name('nilai.index');
-    Route::get('/nilai/create/{mahasiswa}', [DosenNilai::class, 'create'])->name('nilai.create');
-    Route::post('/nilai', [DosenNilai::class, 'store'])->name('nilai.store');
+
 
     Route::get('/laporan', [DosenLaporan::class, 'index'])->name('laporan.index');
     Route::put('/laporan/{laporan}', [DosenLaporan::class, 'update'])->name('laporan.update');

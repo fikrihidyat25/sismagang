@@ -59,7 +59,7 @@
                                     @if($pengajuanAktif->status === 'menunggu')
                                         Sedang Diproses Admin
                                     @elseif($pengajuanAktif->status === 'disetujui')
-                                        Pengajuan Disetujui! 🎉
+                                        Pengajuan Disetujui!
                                     @else
                                         Pengajuan Ditolak
                                     @endif

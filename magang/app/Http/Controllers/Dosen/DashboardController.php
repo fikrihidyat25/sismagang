@@ -20,7 +20,6 @@ class DashboardController extends Controller
                 'totalMahasiswa' => 0,
                 'menungguBimbingan' => 0,
                 'menungguLogbook' => 0,
-                'belumDinilai' => 0,
                 'recentBimbingans' => collect([])
             ]);
         }
@@ -42,12 +41,7 @@ class DashboardController extends Controller
             ->where('status', 'menunggu')
             ->count();
 
-        // Hitung mahasiswa bimbingan yang belum dinilai
-        $sudahDinilai = Nilai::where('dosen_id', $dosen->id)->pluck('mahasiswa_id');
-        $belumDinilai = PengajuanPkl::where('dosen_id', $dosen->id)
-            ->where('status', 'disetujui')
-            ->whereNotIn('mahasiswa_id', $sudahDinilai)
-            ->count();
+
 
         // Aktivitas terbaru
         $recentBimbingans = Bimbingan::with('mahasiswa')
@@ -61,7 +55,6 @@ class DashboardController extends Controller
             'totalMahasiswa',
             'menungguBimbingan',
             'menungguLogbook',
-            'belumDinilai',
             'recentBimbingans'
         ));
     }

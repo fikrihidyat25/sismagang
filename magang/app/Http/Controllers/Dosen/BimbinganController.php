@@ -51,7 +51,7 @@ class BimbinganController extends Controller
         }
 
         $request->validate([
-            'status' => 'required|in:disetujui,direvisi',
+            'status' => 'required|in:acc,revisi',
             'catatan_dosen' => 'nullable|string'
         ]);
 

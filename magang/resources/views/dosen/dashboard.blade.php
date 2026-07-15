@@ -19,7 +19,7 @@
 
         @if(isset($totalMahasiswa))
         {{-- Stats Grid --}}
-        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
             <!-- Stat 1 -->
             <div class="bg-white dark:bg-[#1a1a1a] rounded-xl border border-gray-200 dark:border-gray-800 p-5 flex items-center gap-5 shadow-sm hover:border-gray-300 dark:hover:border-gray-700 transition-colors duration-300">
                 <div class="bg-indigo-100 dark:bg-indigo-900/20 p-4 rounded-xl text-indigo-600 dark:text-indigo-400 flex-shrink-0 transition-colors">
@@ -53,16 +53,7 @@
                 </div>
             </div>
 
-            <!-- Stat 4 -->
-            <div class="bg-white dark:bg-[#1a1a1a] rounded-xl border border-gray-200 dark:border-gray-800 p-5 flex items-center gap-5 shadow-sm hover:border-gray-300 dark:hover:border-gray-700 transition-colors duration-300">
-                <div class="bg-green-100 dark:bg-green-900/20 p-4 rounded-xl text-green-600 dark:text-green-500 flex-shrink-0 transition-colors">
-                    <svg class="w-7 h-7" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
-                </div>
-                <div>
-                    <span class="block text-xs font-bold text-gray-500 dark:text-gray-400 uppercase tracking-wider mb-1 transition-colors">Belum Dinilai</span>
-                    <span class="block text-3xl font-bold text-gray-900 dark:text-white leading-none transition-colors">{{ $belumDinilai }}</span>
-                </div>
-            </div>
+
         </div>
 
         <div class="flex flex-col gap-6">
@@ -128,14 +119,7 @@
                         </div>
                     </a>
                     
-                    <a href="{{ route('dosen.nilai.index') }}" class="flex items-center p-4 border border-gray-200 dark:border-gray-800 rounded-xl hover:border-green-300 hover:bg-green-50 dark:hover:border-green-500/50 dark:hover:bg-green-900/10 transition-all group">
-                        <div class="bg-green-100 text-green-600 dark:bg-green-900/20 p-3 rounded-lg dark:text-green-500 group-hover:bg-green-200 dark:group-hover:bg-green-900/40 transition-colors mr-3">
-                            <svg class="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" /></svg>
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-sm text-gray-900 dark:text-gray-200 group-hover:text-green-700 dark:group-hover:text-green-400 transition-colors">Penilaian</h4>
-                        </div>
-                    </a>
+
                 </div>
             </div>
         </div>

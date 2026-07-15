@@ -71,8 +71,8 @@
                                                         <div class="mb-4">
                                                             <label class="block text-sm font-medium text-gray-700 dark:text-gray-300 mb-1 text-left">Status Review</label>
                                                             <select name="status" required class="w-full rounded-md border-gray-300 dark:border-gray-600 bg-white dark:bg-gray-700 text-gray-900 dark:text-gray-100 shadow-sm focus:border-undhari-maroon focus:ring focus:ring-undhari-maroon focus:ring-opacity-50">
-                                                                <option value="direvisi">Perlu Direvisi</option>
-                                                                <option value="disetujui">Disetujui</option>
+                                                                <option value="revisi">Perlu Direvisi</option>
+                                                                <option value="acc">Disetujui</option>
                                                             </select>
                                                         </div>
                                                         <div class="mb-2">
